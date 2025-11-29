@@ -1,0 +1,199 @@
+
+*,
+::before,
+::after{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+label{
+  font-size: 20px;
+ margin-bottom: 40px;
+  /* gap:20px; */
+}
+
+html,
+body{
+  height: 100%;
+  width: 100%;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container{
+  background-color: #FFF;
+  padding: 32px 48px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  margin-top: 30px; 
+  /* margin:0px; */
+  box-shadow: 8px 8px 24px 0px rgba(66, 68, 90, 1);
+}
+
+.container > h1{
+  margin-bottom: 20px;
+}
+
+.container > form{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.container div{
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2px;
+}
+
+.container input{
+  width: 100%;
+  font-size: 20px;
+  padding: 10px;
+  border: none;
+  outline: none;
+  padding: 0px;
+  /* margin-bottom: 4px; */
+  border-bottom: 1px solid black;
+}
+
+.container input::placeholder{
+  font-size: 12px;
+  font-style: italic;
+  padding: 0px;
+  
+}
+.formtitle
+{
+  font-size: 24px;
+  text-align: center;
+}
+.expensedesc
+{
+ margin-bottom: 10px;
+}
+.amtdesc
+{
+  margin-bottom: 10px;
+}
+button{
+  background-color: purple;
+  border: none;
+  font-size: 15px;
+  color: white;
+  border-radius: 5px;
+  padding: 8px;
+  cursor: pointer;
+  margin: 10px 0;
+}
+/* expense tracker css */
+
+
+.user-section
+{
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  position: relative; 
+}
+
+.expense-list
+{
+  font-family: Arial,  sans-serif;
+}
+.expense-item{
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+
+}
+
+.expense-description
+{
+  font-weight:bold;
+}
+.delete-button
+{
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 4px 7px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+.balance-container
+{
+  /* font-family: sans-serif; */
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  /* background: rgba(255, 255, 255, 0.1); */
+  list-style: none;
+  padding: 20px;
+  /* gap: 30px; */
+  /* color: #d9d9d9 */
+  border-radius: 12px;
+  text-align: left;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  border: 2px solid purple;
+  /* color: #ebebeb; */
+}
+.amounts-container
+{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 20px 0;
+   padding: 10px;
+  /* font-family: Arial, poppins; */
+  font-size: 18px;
+  border-radius: 6px;
+  border: 2px solid purple;
+   margin-left: auto;
+  margin-right: auto;
+  font-weight: bold;
+  /* gap: 60px; */
+  
+}
+
+.income-item, .expense-item {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between label and value */
+}
+.income-amount
+{
+  color: #27ae60;
+  font-weight: bold;
+  
+}
+.expense-amount
+{
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+.logout-button {
+  position: fixed;      /* stays on the page, not affected by container */
+  top: 20px;            /* distance from top of viewport */
+  right: 20px;          /* distance from right of viewport */
+  background-color: purple; /* keeps your purple style */
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  font-size: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  z-index: 1000;        /* ensures it stays above other elements */
+}
